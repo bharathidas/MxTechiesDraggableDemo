@@ -1,7 +1,7 @@
 # MxTechiesDraggableDemo
 
 An example Mendix module (`MxTechiesDraggableDemo`) showing how to use the
-[MxTechies Draggable](https://github.com/bharathidas/MxTechiesDraggable) widget (2.0.0).
+[MxTechies Draggable](https://github.com/bharathidas/MxTechiesDraggable) widget (2.0.1).
 It ports every box from the [react-draggable demo page](https://react-grid-layout.github.io/react-draggable/)
 to a Mendix page, adds the 2.0 examples (canvas, sortable lists and kanban, photo grid, saved layouts), and has a
 separate page that drags items inside a **list view**.
@@ -46,7 +46,7 @@ by `DS_ListDemo_Board` the first time the page opens.
 ## Installation
 
 1. Import `releases/MxTechiesDraggableDemo.mpk` through **App > Import module package** in Studio Pro. The MxTechies
-   Draggable 2.0.0 widget comes with it; keep a newer version if your `widgets` folder already has one.
+   Draggable 2.0.1 widget comes with it; keep a newer version if your `widgets` folder already has one.
 2. Add the pages `Draggable_Test` and `Draggable_ListView` to your navigation.
 3. Give the module role **User** to the user roles that should see the pages and run the app. The example data is
    created the first time a page opens.
